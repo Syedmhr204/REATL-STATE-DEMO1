@@ -1,0 +1,32 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+[hidden]{display:none!important}
+body{min-height:100vh}
+.auth{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:1rem;background:linear-gradient(to right,#e2e2e2,#c9d6ff)}
+.box{background:#fff;width:100%;max-width:420px;padding:2rem;border-radius:10px;box-shadow:0 20px 35px #0001;text-align:center}
+.box label{display:block;text-align:left;margin:1rem 0;color:#743c09}
+.box input{display:block;width:100%;padding:.5rem 0;border:0;border-bottom:1px solid #777;font-size:1rem}
+.box input:focus{border-bottom:2px solid #743c09;outline:0}
+.box p{margin-top:1rem}
+.box p button{border:0;background:none;color:#743c09;font-weight:bold;cursor:pointer;font-size:1rem}
+.btn{width:100%;padding:.7rem;border:0;border-radius:5px;background:#743c09;color:#fff;font-size:1rem;cursor:pointer}
+.error{color:#a00;margin-bottom:1rem}
+.site{background:#000;color:#fff;display:flex;flex-direction:column}
+header{background:#743c09;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-around;align-items:center;padding:1.5rem 1rem}
+header a{color:#fff;text-decoration:none;margin-right:1rem}
+header .logo{font-size:1.5rem;font-weight:900}
+header .out{background:#181818;padding:.5rem 1rem;border-radius:4px;margin:0 0 0 .5rem}
+main{flex:1;padding:2rem 1rem;text-align:center}
+h1,h2{margin:1rem 0 1.5rem}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem}
+.wide .tile{position:relative;flex:1 1 260px;color:#fff}
+.tile img{display:block;width:100%;height:140px;object-fit:cover;border-radius:6px}
+.tile b{position:absolute;top:12px;left:12px;text-shadow:0 1px 4px #000}
+figure{background:#64260a;border-radius:8px;padding:1rem;width:170px}
+figure img{width:100%;height:270px;object-fit:cover}
+.person{background:#fff;color:#222;width:190px}
+.person img{width:100px;height:100px;border-radius:50%;margin-bottom:.5rem}
+.room{width:220px;max-width:100%}
+.cover{width:100%;max-width:900px}
+.grid p{width:100%}
+video{width:100%;max-width:960px}
+footer{background:#222;padding:1rem;text-align:center}
