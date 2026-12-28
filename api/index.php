@@ -43,13 +43,13 @@ function field($type, $name, $label) {
 <?php if ($error): ?><p class="error" role="alert"><?= e($error) ?></p><?php endif; ?>
 <div class="box" id="signIn" <?= $signup ? 'hidden' : '' ?>>
   <h1>Sign in</h1>
-  <form method="post" action="/"><?php field('email','email','Email'); field('password','password','Password'); ?>
+  <form method="post" action="/index.php"><?php field('email','email','Email'); field('password','password','Password'); ?>
     <button class="btn" name="signIn">Sign in</button></form>
   <p>No account yet? <button type="button" id="signUpButton">Sign up</button></p>
 </div>
 <div class="box" id="signup" <?= $signup ? '' : 'hidden' ?>>
   <h1>Register</h1>
-  <form method="post" action="/"><?php field('text','fName','First name'); field('text','lName','Last name'); field('email','email','Email'); field('password','password','Password (8+ characters)'); ?>
+  <form method="post" action="/index.php"><?php field('text','fName','First name'); field('text','lName','Last name'); field('email','email','Email'); field('password','password','Password (8+ characters)'); ?>
     <button class="btn" name="signUp">Sign up</button></form>
   <p>Already have an account? <button type="button" id="signInButton">Sign in</button></p>
 </div>
