@@ -35,10 +35,9 @@ function go($url) { header("Location: $url"); exit; }
 
 function top($title) {
     $u = user();
-    if (!$u) go('/');
     echo '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
       . '<title>' . e($title) . ' | HOMO</title><link rel="stylesheet" href="/styles.css"></head><body class="site">'
       . '<header><a class="logo" href="/home.php">HOMO</a><nav><a href="/home.php">Home</a><a href="/properties.php">Properties</a><a href="/about.php">About</a></nav>'
-      . '<div><span>Welcome, ' . e($u['name']) . '</span> <a class="out" href="/logout.php">Logout</a></div></header><main>';
+      . '<div>' . ($u ? '<span>Welcome, ' . e($u['name']) . '</span> <a class="out" href="/logout.php">Logout</a>' : '<a class="out" href="/index.php">Login</a>') . '</div></header><main>';
 }
 function bottom() { echo '</main><footer>&copy; ' . date('Y') . ' HOMO. Choose your best future.</footer></body></html>'; }
